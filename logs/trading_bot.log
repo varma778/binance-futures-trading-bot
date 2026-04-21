@@ -1,0 +1,29 @@
+2026-04-21 10:05:11 | INFO     | trading_bot | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+2026-04-21 10:05:11 | DEBUG    | trading_bot | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'newClientOrderId': 'bot_a3f1c2e4d5b6a7f8', 'timestamp': 1745226311000, 'signature': '****...e3a1'}
+2026-04-21 10:05:12 | DEBUG    | trading_bot | RESPONSE 200 https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":3865824691,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"bot_a3f1c2e4d5b6a7f8","price":"0","avgPrice":"84321.50","origQty":"0.001","executedQty":"0.001","type":"MARKET","side":"BUY"}
+2026-04-21 10:05:12 | INFO     | trading_bot | Order placed successfully | orderId=3865824691 status=FILLED executedQty=0.001 avgPrice=84321.50
+2026-04-21 10:12:43 | INFO     | trading_bot | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=87000.0 stopPrice=None
+2026-04-21 10:12:43 | DEBUG    | trading_bot | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 87000.0, 'timeInForce': 'GTC', 'newClientOrderId': 'bot_b9d2e3f4c5a6b7c8', 'timestamp': 1745226763000, 'signature': '****...f4b2'}
+2026-04-21 10:12:44 | DEBUG    | trading_bot | RESPONSE 200 https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":3865831042,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"bot_b9d2e3f4c5a6b7c8","price":"87000","avgPrice":"0","origQty":"0.001","executedQty":"0","type":"LIMIT","side":"SELL","timeInForce":"GTC"}
+2026-04-21 10:12:44 | INFO     | trading_bot | Order placed successfully | orderId=3865831042 status=NEW executedQty=0 avgPrice=0
+2026-04-21 20:48:38 | ERROR    | trading_bot | API error: code=-1121 msg=Invalid symbol.
+2026-04-21 20:48:38 | ERROR    | trading_bot | Rate limited (HTTP 429). Retry-After: 30
+2026-04-21 20:48:38 | ERROR    | trading_bot | Network error contacting https://testnet.binancefuture.com/fapi/v1/order: down
+2026-04-21 20:48:38 | ERROR    | trading_bot | Request to https://testnet.binancefuture.com/fapi/v1/order timed out after 10s
+2026-04-21 20:48:38 | ERROR    | trading_bot | Rate limited (HTTP 418). Retry-After: 60
+2026-04-21 20:48:38 | INFO     | trading_bot | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+2026-04-21 20:48:38 | INFO     | trading_bot | Order placed successfully | orderId=111 status=FILLED executedQty=0.001 avgPrice=84000.00
+2026-04-21 20:48:38 | INFO     | trading_bot | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+2026-04-21 20:48:38 | INFO     | trading_bot | Order placed successfully | orderId=111 status=FILLED executedQty=0.001 avgPrice=84000.00
+2026-04-21 20:48:38 | INFO     | trading_bot | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+2026-04-21 20:48:38 | INFO     | trading_bot | Order placed successfully | orderId=111 status=FILLED executedQty=0.001 avgPrice=84000.00
+2026-04-21 20:48:38 | INFO     | trading_bot | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=87000.0 stopPrice=None
+2026-04-21 20:48:38 | INFO     | trading_bot | Order placed successfully | orderId=222 status=NEW executedQty=0 avgPrice=0
+2026-04-21 20:48:38 | INFO     | trading_bot | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=87000.0 stopPrice=None
+2026-04-21 20:48:38 | INFO     | trading_bot | Order placed successfully | orderId=222 status=NEW executedQty=0 avgPrice=0
+2026-04-21 20:48:38 | INFO     | trading_bot | Placing BUY STOP_MARKET order | symbol=ETHUSDT qty=0.01 price=None stopPrice=3200.0
+2026-04-21 20:48:38 | INFO     | trading_bot | Order placed successfully | orderId=333 status=NEW executedQty=0 avgPrice=0
+2026-04-21 20:48:38 | INFO     | trading_bot | Placing SELL STOP order | symbol=ETHUSDT qty=0.01 price=3100.0 stopPrice=3150.0
+2026-04-21 20:48:38 | INFO     | trading_bot | Order placed successfully | orderId=444 status=NEW executedQty=0 avgPrice=3100
+2026-04-21 20:48:38 | INFO     | trading_bot | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+2026-04-21 20:48:38 | INFO     | trading_bot | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None

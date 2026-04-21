@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+.pytest_cache/
+dist/
+build/
+
+# ignore runtime logs but keep sample logs in logs/
+logs/trading_bot.log.1
+logs/trading_bot.log.2
+logs/trading_bot.log.3

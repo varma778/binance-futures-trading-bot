@@ -1,0 +1,4 @@
+2026-04-21 10:12:43 | INFO     | trading_bot | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=87000.0 stopPrice=None
+2026-04-21 10:12:43 | DEBUG    | trading_bot | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 87000.0, 'timeInForce': 'GTC', 'newClientOrderId': 'bot_b9d2e3f4c5a6b7c8', 'timestamp': 1745226763000, 'signature': '****...f4b2'}
+2026-04-21 10:12:44 | DEBUG    | trading_bot | RESPONSE 200 https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":3865831042,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"bot_b9d2e3f4c5a6b7c8","price":"87000","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQuote":"0","type":"LIMIT","side":"SELL","timeInForce":"GTC"}
+2026-04-21 10:12:44 | INFO     | trading_bot | Order placed successfully | orderId=3865831042 status=NEW executedQty=0 avgPrice=0
